@@ -7,8 +7,8 @@ Dependencies
 ------------
 
 ```
-src: git@github.com:wacko-io/ansible-role-nginx.git
-version: "1.0.0'
+src: git@github.com:wacko-io/ansible-nginx.git
+version: "0.1.0'
 ```
 
 Example Playbook
